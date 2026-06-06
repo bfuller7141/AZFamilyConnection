@@ -42,6 +42,7 @@ const teamCollection = defineCollection({
     bio: z.string(),
     language: z.enum(["en", "es", "both"]).default("en"),
     order: z.number().int().nonnegative().default(999),
+    hidden: z.boolean().default(false),
   }),
 });
 

@@ -17,10 +17,7 @@ const {
   sectionId = "team-members",
 } = Astro.props;
 
-const hiddenTeamMemberIds = new Set(["alexandria-lexi", "alexandria-lexi-es"]);
-
 const allTeamMembers = (await getCollection("team"))
-  .filter((entry) => !hiddenTeamMemberIds.has(entry.id))
   .filter((entry) => !entry.data.hidden)
   .filter((entry) => entry.data.language === language || entry.data.language === "both")
   .filter((entry) => (locations && locations.length > 0 ? locations.includes(entry.data.location) : true))
@@ -284,10 +281,6 @@ if (locations && locations.length > 0) {
 
   .team-location--navajo-county-snowflake-pinetop {
     --team-accent: var(--color-warning);
-  }
-
-  .team-location--portland {
-    --team-accent: var(--color-tertiary);
   }
 
   .team-location--buckeye {

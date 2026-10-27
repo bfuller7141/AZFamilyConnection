@@ -1,4 +1,4 @@
-export type LocationSlug = "phoenix" | "kingman" | "prescott" | "buckeye" | "portland";
+export type LocationSlug = "phoenix" | "kingman" | "prescott" | "buckeye";
 
 export interface LocationPageContent {
   slug: LocationSlug;

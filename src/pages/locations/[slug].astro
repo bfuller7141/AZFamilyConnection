@@ -23,7 +23,7 @@ export function getStaticPaths() {
 const { page } = Astro.props;
 const teamLocationsBySlug: Record<string, string[]> = {
   phoenix: ["Phoenix", "East Valley", "West Valley", "Navajo County - Snowflake / Pinetop"],
-  kingman: ["Kingman"],
+  kingman: ["Mohave County"],
   prescott: ["Prescott"],
   buckeye: ["Buckeye"],
 };
@@ -147,7 +147,7 @@ const servicesForPage =
       <AccordionItem title="Where do you provide services?">
         <p>
           We provide services across Arizona, including the Phoenix metro area, Flagstaff, Prescott,
-          and Kingman.
+          and Mohave County.
           For location availability in your area, please <a href="/contact/" class="link-inline">contact us</a>.
         </p>
       </AccordionItem>

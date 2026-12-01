@@ -16,7 +16,7 @@ const translations: Record<Language, I18nStrings> = {
         label: 'Locations',
         children: [
           { label: 'Phoenix', url: '/locations/phoenix/' },
-          { label: 'Kingman', url: '/locations/kingman/' },
+          { label: 'Mohave County', url: '/locations/kingman/' },
           { label: 'Prescott', url: '/locations/prescott/' },
           { label: 'Buckeye', url: '/locations/buckeye/' },
         ],
@@ -40,7 +40,7 @@ const translations: Record<Language, I18nStrings> = {
         label: 'Ubicaciones',
         children: [
           { label: 'Phoenix', url: '/es/locations/phoenix/' },
-          { label: 'Kingman', url: '/es/locations/kingman/' },
+          { label: 'Condado de Mohave', url: '/es/locations/kingman/' },
           { label: 'Prescott', url: '/es/locations/prescott/' },
           { label: 'Buckeye', url: '/es/locations/buckeye/' },
         ],

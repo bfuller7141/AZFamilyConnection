@@ -47,13 +47,13 @@ export const locationPagesEn: LocationPageContent[] = [
   },
   {
     slug: "kingman",
-    city: "Kingman",
-    subtitle: "Kingman Services",
-    title: "Supervised Visitation in Kingman",
+    city: "Mohave County",
+    subtitle: "Mohave County Services",
+    title: "Supervised Visitation in Mohave County",
     description:
-      "Arizona Family Connections provides compassionate visitation support for families in and around Kingman.",
+      "Arizona Family Connections provides compassionate visitation support for families throughout Mohave County.",
     intro:
-      "Families in Kingman can access supervised visitation, exchange support, and professional documentation tailored to case needs.",
+      "Families in Mohave County can access supervised visitation, exchange support, and professional documentation tailored to case needs.",
     highlights: [
       {
         icon: "/images/home-icon.svg",
@@ -170,13 +170,13 @@ export const locationPagesEs: LocationPageContent[] = [
   },
   {
     slug: "kingman",
-    city: "Kingman",
-    subtitle: "Servicios en Kingman",
-    title: "Visitas supervisadas en Kingman",
+    city: "Condado de Mohave",
+    subtitle: "Servicios en el condado de Mohave",
+    title: "Visitas supervisadas en el condado de Mohave",
     description:
-      "Arizona Family Connections ofrece apoyo compasivo de visitas supervisadas para familias en Kingman y alrededores.",
+      "Arizona Family Connections ofrece apoyo compasivo de visitas supervisadas para familias en todo el condado de Mohave.",
     intro:
-      "Las familias en Kingman pueden acceder a visitas supervisadas, intercambios seguros y documentación profesional.",
+      "Las familias del condado de Mohave pueden acceder a visitas supervisadas, intercambios seguros y documentación profesional.",
     highlights: [
       {
         icon: "/images/home-icon.svg",

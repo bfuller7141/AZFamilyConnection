@@ -205,6 +205,32 @@ const esUrl = normalizedBasePath === "/" ? "/es/" : `/es${normalizedBasePath}/`;
       </div>
     </div>
 
+    <div class="footer-award">
+      <button class="award-trigger" type="button" aria-label="View Best of 2026 award plaque" aria-haspopup="dialog" aria-controls="award-dialog">
+        <img
+          src="/images/award-plaque-BR615029.png"
+          alt=""
+          loading="lazy"
+          width="3000"
+          height="3755"
+        />
+      </button>
+    </div>
+
+    <dialog class="award-dialog" id="award-dialog" aria-label="Best of 2026 award plaque">
+      <button class="award-close" type="button" aria-label="Close award plaque">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
+      <img
+        src="/images/award-plaque-BR615029.png"
+        alt="Best of 2026 award winner: Arizona Family Connections, Family Service Center, State of Arizona"
+        width="3000"
+        height="3755"
+      />
+    </dialog>
+
     <!-- Footer Bottom -->
     <div class="footer-bottom">
       <div class="footer-bottom-content">
@@ -222,6 +248,18 @@ const esUrl = normalizedBasePath === "/" ? "/es/" : `/es${normalizedBasePath}/`;
     </div>
   </div>
 </footer>
+
+<script>
+  const awardDialog = document.querySelector<HTMLDialogElement>("#award-dialog");
+  const awardTrigger = document.querySelector<HTMLButtonElement>(".award-trigger");
+  const awardClose = document.querySelector<HTMLButtonElement>(".award-close");
+
+  awardTrigger?.addEventListener("click", () => awardDialog?.showModal());
+  awardClose?.addEventListener("click", () => awardDialog?.close());
+  awardDialog?.addEventListener("click", (event) => {
+    if (event.target === awardDialog) awardDialog.close();
+  });
+</script>
 
 <style>
   .footer {
@@ -324,6 +362,116 @@ const esUrl = normalizedBasePath === "/" ? "/es/" : `/es${normalizedBasePath}/`;
   .reviews-link:focus-visible {
     outline: 0;
     box-shadow: var(--focus-ring);
+  }
+
+  .footer-award {
+    display: flex;
+    justify-content: flex-end;
+    margin: 0 0 var(--space-4);
+  }
+
+  .footer-award img {
+    display: block;
+    width: 104px;
+    height: 120px;
+    object-fit: cover;
+    object-position: center 8%;
+    border-radius: var(--radius-sm);
+  }
+
+  .award-trigger {
+    display: block;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    cursor: zoom-in;
+    appearance: none;
+    line-height: 0;
+  }
+
+  .award-trigger:hover {
+    opacity: 0.9;
+  }
+
+  .award-trigger:focus-visible,
+  .award-close:focus-visible {
+    outline: 3px solid var(--brand-primary-500);
+    outline-offset: 3px;
+  }
+
+  .award-dialog {
+    position: fixed;
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
+    width: min(92vw, 620px);
+    max-width: none;
+    max-height: 92dvh;
+    padding: 12px;
+    overflow: hidden;
+    border: 0;
+    border-radius: var(--radius-md);
+    background: #fff;
+    box-shadow: 0 20px 60px rgb(0 0 0 / 35%);
+  }
+
+  .award-dialog[open] {
+    display: block;
+  }
+
+  .award-dialog::backdrop {
+    background: rgb(0 0 0 / 72%);
+  }
+
+  .award-dialog img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: calc(92vw - 24px);
+    max-height: calc(92dvh - 24px);
+    object-fit: contain;
+    margin: 0 auto;
+  }
+
+  .award-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 1;
+    display: grid;
+    width: 32px;
+    height: 32px;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: rgb(255 255 255 / 94%);
+    color: #222;
+    box-shadow: 0 1px 5px rgb(0 0 0 / 25%);
+    cursor: pointer;
+    padding: 0;
+    font-size: 0;
+    line-height: 1;
+    appearance: none;
+  }
+
+  .award-close:hover {
+    background: #fff;
+    color: #111;
+    transform: none;
+  }
+
+  .award-close svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+    flex: none;
+    max-width: none;
+    height: 18px;
+    overflow: visible;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
   }
 
   .social-link {

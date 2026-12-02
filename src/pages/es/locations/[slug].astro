@@ -22,10 +22,10 @@ export function getStaticPaths() {
 
 const { page } = Astro.props;
 const teamLocationsBySlug: Record<string, string[]> = {
-  phoenix: ["Phoenix", "East Valley", "West Valley", "Navajo County - Snowflake / Pinetop"],
-  kingman: ["Mohave County"],
-  prescott: ["Prescott"],
-  buckeye: ["Buckeye"],
+  "phoenix-metro": ["Phoenix", "East Valley", "West Valley"],
+  "mohave-county": ["Mohave County"],
+  "yavapai-county": ["Yavapai County"],
+  "snowflake-pinetop": ["Navajo County - Snowflake / Pinetop"],
 };
 const teamLocations = teamLocationsBySlug[page.slug] ?? [page.city];
 const locationServices = [
@@ -61,7 +61,7 @@ const locationServices = [
   },
 ];
 const servicesForPage =
-  page.slug === "phoenix"
+  page.slug === "phoenix-metro"
     ? locationServices
     : locationServices.filter((service) => service.title !== "Visitas supervisadas");
 ---
@@ -151,7 +151,7 @@ const servicesForPage =
       <AccordionItem title="Donde brindan servicios?">
         <p>
           Brindamos servicios en todo Arizona, incluyendo el area metropolitana de
-          Phoenix, Flagstaff, Prescott y el condado de Mohave.
+          Phoenix, el condado de Mohave, el condado de Yavapai y Snowflake / Pinetop.
           Para confirmar disponibilidad en su area, <a href="/es/contact/" class="link-inline">contactenos</a>.
         </p>
       </AccordionItem>

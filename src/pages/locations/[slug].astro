@@ -22,10 +22,10 @@ export function getStaticPaths() {
 
 const { page } = Astro.props;
 const teamLocationsBySlug: Record<string, string[]> = {
-  phoenix: ["Phoenix", "East Valley", "West Valley", "Navajo County - Snowflake / Pinetop"],
-  kingman: ["Mohave County"],
-  prescott: ["Prescott"],
-  buckeye: ["Buckeye"],
+  "phoenix-metro": ["Phoenix", "East Valley", "West Valley"],
+  "mohave-county": ["Mohave County"],
+  "yavapai-county": ["Yavapai County"],
+  "snowflake-pinetop": ["Navajo County - Snowflake / Pinetop"],
 };
 const teamLocations = teamLocationsBySlug[page.slug] ?? [page.city];
 const locationServices = [
@@ -61,7 +61,7 @@ const locationServices = [
   },
 ];
 const servicesForPage =
-  page.slug === "phoenix"
+  page.slug === "phoenix-metro"
     ? locationServices
     : locationServices.filter((service) => service.title !== "Supervised Visitation");
 ---
@@ -146,8 +146,8 @@ const servicesForPage =
 
       <AccordionItem title="Where do you provide services?">
         <p>
-          We provide services across Arizona, including the Phoenix metro area, Flagstaff, Prescott,
-          and Mohave County.
+          We provide services across Arizona, including the Phoenix metro area, Mohave County,
+          Yavapai County, and Snowflake / Pinetop.
           For location availability in your area, please <a href="/contact/" class="link-inline">contact us</a>.
         </p>
       </AccordionItem>

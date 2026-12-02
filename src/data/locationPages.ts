@@ -1,4 +1,4 @@
-export type LocationSlug = "phoenix" | "kingman" | "prescott" | "buckeye";
+export type LocationSlug = "phoenix-metro" | "mohave-county" | "yavapai-county" | "snowflake-pinetop";
 
 export interface LocationPageContent {
   slug: LocationSlug;
@@ -16,12 +16,12 @@ export interface LocationPageContent {
 
 export const locationPagesEn: LocationPageContent[] = [
   {
-    slug: "phoenix",
-    city: "Phoenix",
-    subtitle: "Phoenix Services",
-    title: "Supervised Visitation in Phoenix",
+    slug: "phoenix-metro",
+    city: "Phoenix Metro",
+    subtitle: "Phoenix Metro Services",
+    title: "Supervised Visitation in the Phoenix Metro Area",
     description:
-      "Arizona Family Connections supports families across Phoenix with safe, structured visitation and exchange services.",
+      "Arizona Family Connections supports families across the Phoenix Metro area with safe, structured visitation and exchange services.",
     intro:
       "Our Phoenix location support focuses on child-centered, neutral supervision for families navigating court-ordered parenting time.",
     highlights: [
@@ -46,7 +46,7 @@ export const locationPagesEn: LocationPageContent[] = [
     ],
   },
   {
-    slug: "kingman",
+    slug: "mohave-county",
     city: "Mohave County",
     subtitle: "Mohave County Services",
     title: "Supervised Visitation in Mohave County",
@@ -76,14 +76,14 @@ export const locationPagesEn: LocationPageContent[] = [
     ],
   },
   {
-    slug: "prescott",
-    city: "Prescott",
-    subtitle: "Prescott Services",
-    title: "Supervised Visitation in Prescott",
+    slug: "yavapai-county",
+    city: "Yavapai County",
+    subtitle: "Yavapai County Services",
+    title: "Supervised Visitation in Yavapai County",
     description:
-      "Arizona Family Connections helps Prescott-area families with consistent, neutral supervised visitation services.",
+      "Arizona Family Connections helps families throughout Yavapai County with consistent, neutral supervised visitation services.",
     intro:
-      "Our Prescott support emphasizes safety, clarity, and consistency so families can move forward with confidence.",
+      "Our Yavapai County support emphasizes safety, clarity, and consistency so families can move forward with confidence.",
     highlights: [
       {
         icon: "/images/home-icon.svg",
@@ -106,14 +106,14 @@ export const locationPagesEn: LocationPageContent[] = [
     ],
   },
   {
-    slug: "buckeye",
-    city: "Buckeye",
-    subtitle: "Buckeye Services",
-    title: "Supervised Visitation in Buckeye",
+    slug: "snowflake-pinetop",
+    city: "Snowflake / Pinetop",
+    subtitle: "Navajo County Services",
+    title: "Supervised Visitation in Snowflake / Pinetop",
     description:
-      "Arizona Family Connections supports families in Buckeye with safe, structured supervised visitation and exchange services.",
+      "Arizona Family Connections supports families in Snowflake and Pinetop with safe, structured supervised visitation and exchange services.",
     intro:
-      "Our Buckeye team provides child-centered supervision and dependable service options tailored to each family plan.",
+      "Our Navajo County team provides child-centered supervision and dependable service options tailored to each family plan.",
     highlights: [
       {
         icon: "/images/home-icon.svg",
@@ -139,12 +139,12 @@ export const locationPagesEn: LocationPageContent[] = [
 
 export const locationPagesEs: LocationPageContent[] = [
   {
-    slug: "phoenix",
-    city: "Phoenix",
-    subtitle: "Servicios en Phoenix",
-    title: "Visitas supervisadas en Phoenix",
+    slug: "phoenix-metro",
+    city: "Phoenix Metro",
+    subtitle: "Servicios en Phoenix Metro",
+    title: "Visitas supervisadas en Phoenix Metro",
     description:
-      "Arizona Family Connections apoya a familias en Phoenix con servicios de visita y entrega seguros y estructurados.",
+      "Arizona Family Connections apoya a familias en el area metropolitana de Phoenix con servicios de visita y entrega seguros y estructurados.",
     intro:
       "Nuestro apoyo en Phoenix se centra en la seguridad infantil, la neutralidad y la conexión significativa entre padres e hijos.",
     highlights: [
@@ -169,7 +169,7 @@ export const locationPagesEs: LocationPageContent[] = [
     ],
   },
   {
-    slug: "kingman",
+    slug: "mohave-county",
     city: "Condado de Mohave",
     subtitle: "Servicios en el condado de Mohave",
     title: "Visitas supervisadas en el condado de Mohave",
@@ -199,14 +199,14 @@ export const locationPagesEs: LocationPageContent[] = [
     ],
   },
   {
-    slug: "prescott",
-    city: "Prescott",
-    subtitle: "Servicios en Prescott",
-    title: "Visitas supervisadas en Prescott",
+    slug: "yavapai-county",
+    city: "Condado de Yavapai",
+    subtitle: "Servicios en el condado de Yavapai",
+    title: "Visitas supervisadas en el condado de Yavapai",
     description:
-      "Arizona Family Connections ayuda a familias del area de Prescott con servicios de visitas supervisadas neutrales y consistentes.",
+      "Arizona Family Connections ayuda a familias de todo el condado de Yavapai con servicios de visitas supervisadas neutrales y consistentes.",
     intro:
-      "Nuestro apoyo en Prescott prioriza seguridad, claridad y constancia para avanzar con mayor confianza.",
+      "Nuestro apoyo en el condado de Yavapai prioriza seguridad, claridad y constancia para avanzar con mayor confianza.",
     highlights: [
       {
         icon: "/images/home-icon.svg",
@@ -229,14 +229,14 @@ export const locationPagesEs: LocationPageContent[] = [
     ],
   },
   {
-    slug: "buckeye",
-    city: "Buckeye",
-    subtitle: "Servicios en Buckeye",
-    title: "Visitas supervisadas en Buckeye",
+    slug: "snowflake-pinetop",
+    city: "Snowflake / Pinetop",
+    subtitle: "Servicios del condado de Navajo",
+    title: "Visitas supervisadas en Snowflake / Pinetop",
     description:
-      "Arizona Family Connections apoya a familias en Buckeye con servicios de visita e intercambio seguros y estructurados.",
+      "Arizona Family Connections apoya a familias en Snowflake y Pinetop con servicios de visita e intercambio seguros y estructurados.",
     intro:
-      "Nuestro equipo en Buckeye brinda supervision centrada en el bienestar infantil y opciones de servicio adaptadas a cada plan familiar.",
+      "Nuestro equipo del condado de Navajo brinda supervision centrada en el bienestar infantil y opciones de servicio adaptadas a cada plan familiar.",
     highlights: [
       {
         icon: "/images/home-icon.svg",

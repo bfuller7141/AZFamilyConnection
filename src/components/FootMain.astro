@@ -30,10 +30,10 @@ const footerAriaLabel = language === "es" ? "Pie del sitio" : "Site footer";
 const footerNavAriaLabel = language === "es" ? "Navegación del pie de página" : "Footer navigation";
 const legalAriaLabel = language === "es" ? "Enlaces legales" : "Legal links";
 const officeLocations = [
-  { label: "Phoenix", slug: "phoenix" },
-  { label: "Mohave County", slug: "kingman" },
-  { label: "Prescott", slug: "prescott" },
-  { label: "Buckeye", slug: "buckeye" },
+  { label: "Phoenix Metro", slug: "phoenix-metro" },
+  { label: "Mohave County", slug: "mohave-county" },
+  { label: "Yavapai County", slug: "yavapai-county" },
+  { label: "Snowflake / Pinetop", slug: "snowflake-pinetop" },
 ];
 const googleReviewsUrl = "https://www.google.com/maps/place/Arizona+Family+Connections/";
 const legalBasePath = language === "es" ? "/es/legal" : "/legal";
@@ -176,7 +176,7 @@ const esUrl = normalizedBasePath === "/" ? "/es/" : `/es${normalizedBasePath}/`;
         <div class="contact-info">
           <div class="contact-item">
             <p class="contact-label">{phoneLabel}</p>
-            <a href="tel:+14807646689">Phoenix: (480) 764-6689</a>
+            <a href="tel:+14807646689">(480) 764-6689</a>
           </div>
           <div class="contact-item">
             <p class="contact-label">{emailLabel}</p>

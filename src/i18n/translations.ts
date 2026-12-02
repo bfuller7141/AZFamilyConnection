@@ -15,10 +15,10 @@ const translations: Record<Language, I18nStrings> = {
       {
         label: 'Locations',
         children: [
-          { label: 'Phoenix', url: '/locations/phoenix/' },
-          { label: 'Mohave County', url: '/locations/kingman/' },
-          { label: 'Prescott', url: '/locations/prescott/' },
-          { label: 'Buckeye', url: '/locations/buckeye/' },
+          { label: 'Phoenix Metro', url: '/locations/phoenix-metro/' },
+          { label: 'Mohave County', url: '/locations/mohave-county/' },
+          { label: 'Yavapai County', url: '/locations/yavapai-county/' },
+          { label: 'Snowflake / Pinetop', url: '/locations/snowflake-pinetop/' },
         ],
       },
       { label: 'Resources', url: '/resources/' },
@@ -39,10 +39,10 @@ const translations: Record<Language, I18nStrings> = {
       {
         label: 'Ubicaciones',
         children: [
-          { label: 'Phoenix', url: '/es/locations/phoenix/' },
-          { label: 'Condado de Mohave', url: '/es/locations/kingman/' },
-          { label: 'Prescott', url: '/es/locations/prescott/' },
-          { label: 'Buckeye', url: '/es/locations/buckeye/' },
+          { label: 'Phoenix Metro', url: '/es/locations/phoenix-metro/' },
+          { label: 'Condado de Mohave', url: '/es/locations/mohave-county/' },
+          { label: 'Condado de Yavapai', url: '/es/locations/yavapai-county/' },
+          { label: 'Snowflake / Pinetop', url: '/es/locations/snowflake-pinetop/' },
         ],
       },
       { label: 'Recursos', url: '/es/resources/' },
